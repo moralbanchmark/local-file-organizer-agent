@@ -1,0 +1,49 @@
+﻿============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.2.0, pluggy-1.7.0
+rootdir: C:\Users\Administrator\Documents\deepseek-harness\default-workspace\local-file-organizer-agent
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.10.0, platformdirs-4.13.5, cov-7.1.0
+collected 119 items
+
+tests\test_cli.py .......                                                [  5%]
+tests\test_config.py ...................                                 [ 21%]
+tests\test_executor.py .........                                         [ 29%]
+tests\test_paths_and_redaction.py .................................      [ 57%]
+tests\test_planner.py ...........                                        [ 66%]
+tests\test_scanner_rules.py ........                                     [ 73%]
+tests\test_tools.py .......                                              [ 78%]
+tests\test_undo_transaction.py ............                              [ 89%]
+tests\test_zhipu.py .............                                        [100%]
+
+=============================== tests coverage ================================
+_______________ coverage: platform win32, python 3.11.9-final-0 _______________
+
+Name                         Stmts   Miss Branch BrPart  Cover   Missing
+------------------------------------------------------------------------
+src\__init__.py                  1      0      0      0   100%
+src\config.py                  145      5     52      3    96%   53-54, 163, 197, 222
+src\core\__init__.py             0      0      0      0   100%
+src\core\errors.py               7      0      0      0   100%
+src\core\executor.py           119     21     36      5    81%   39, 42-47, 101-110, 185-186, 203, 205, 207-210, 231-232, 240-241
+src\core\models.py             117      2     10      2    97%   175, 177
+src\core\plan_validator.py     111      8     62      8    91%   32, 114, 116, 125, 150, 158, 161, 172
+src\core\planner.py            100      3     36      1    97%   148, 175-176
+src\core\rules.py               47      1     20      1    97%   60
+src\core\scanner.py             76     12     28      3    86%   34, 37-38, 47, 79-81, 95-99
+src\core\transaction.py         88      5     26      5    91%   54, 66, 70, 76, 115
+src\core\undo.py               135     26     40      9    80%   38, 40, 42, 78-79, 87-88, 107, 117, 153-154, 161-162, 168, 170, 174-180, 192-193, 199-200
+src\llm\__init__.py              0      0      0      0   100%
+src\llm\base.py                 20      0      0      0   100%
+src\llm\zhipu.py               110      6     36      8    90%   41->43, 43->45, 51, 124, 131-132, 134->136, 145->115, 148, 192
+src\main.py                    262     52     52     11    78%   147, 204-218, 247-248, 251-252, 277, 286-297, 306-307, 311, 313-314, 318-322, 327-332, 343-360, 424-426, 441-442, 448-452
+src\tools\__init__.py            0      0      0      0   100%
+src\tools\registry.py           45      1     18      1    97%   89
+src\utils\__init__.py            0      0      0      0   100%
+src\utils\logging_utils.py      27      0      4      0   100%
+src\utils\paths.py              92      6     54      6    92%   47, 50, 58, 78, 86, 132
+src\utils\redaction.py          14      0      2      0   100%
+------------------------------------------------------------------------
+TOTAL                         1516    148    476     63    89%
+Coverage HTML written to dir htmlcov
+============================= 119 passed in 8.79s =============================
