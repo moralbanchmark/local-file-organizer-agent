@@ -1,0 +1,44 @@
+# 默认整理规则。target_root 下的内容不会再次被扫描，避免重复搬运。
+target_root: organized
+max_files: 500
+fallback_category: 待确认
+rule_min_confidence: 0.4
+llm_min_confidence: 0.35
+snippet_chars: 200
+ignore_dirs:
+  - .git
+  - .organizer
+  - .venv
+  - venv
+  - __pycache__
+  - node_modules
+  - .pytest_cache
+  - htmlcov
+  - organized
+protected_names:
+  - .env
+  - .env.local
+  - Thumbs.db
+  - desktop.ini
+categories:
+  项目资料:
+    extensions: [.md, .txt, .py, .json, .yaml, .yml, .toml]
+    keywords: [需求, 设计, 项目, 会议, 纪要, 里程碑, 接口, 原型, spec, readme, api, sprint, backlog, 周报]
+  票据:
+    extensions: [.pdf, .png, .jpg, .jpeg, .txt]
+    keywords: [发票, 报销, 收据, invoice, receipt, 行程单, 订单, 付款]
+  图片:
+    extensions: [.png, .jpg, .jpeg, .gif, .webp, .bmp, .svg]
+    keywords: [照片, 截图, 图片, photo, screenshot, 海报, 板书]
+  学习资料:
+    extensions: [.md, .txt, .pdf, .docx, .pptx, .ppt, .xlsx]
+    keywords: [课件, 笔记, 作业, 课程, 复习, 考试, 习题, 实验, 课堂]
+  表格:
+    extensions: [.xlsx, .xls, .csv]
+    keywords: [报表, 清单, 台账, 统计, sheet, data]
+  压缩包:
+    extensions: [.zip, .7z, .rar, .tar, .gz]
+    keywords: [备份, archive, backup]
+  待确认:
+    extensions: []
+    keywords: []
