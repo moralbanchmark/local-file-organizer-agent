@@ -15,6 +15,8 @@ python -m pytest --cov=src --cov-branch --cov-report=term-missing --cov-report=h
 - 原始输出见 `docs/test_output.txt`；覆盖率 HTML 见测试后生成的 `htmlcov/index.html`（不入库）。
 - 另在全新 `.venv` 中按锁定版本安装 `requirements-dev.txt` 后复跑：`119 passed in 6.57s`，确认 README 安装流程在干净环境可执行。
 
+> 说明：所有自动化测试均使用 `tmp_path` 或合成数据，验证的是代码行为与边界条件，不构成真实目录分类准确率指标。真实目录的效果需单独用 `scan`/`plan` 预览评估。
+
 ## 2. 测试用例清单（节选 13 条，覆盖正常/边界/异常）
 
 | 用例编号 | 被测功能 | 输入 / 场景 | 预期结果 | 实际结果 | 是否通过 |
