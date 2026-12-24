@@ -133,7 +133,7 @@ python -m pytest --cov=src --cov-branch --cov-report=term-missing --cov-report=h
 ## 演示材料
 
 - 合成演示工作区：`demo/sample_workspace/`
-- 演示视频：`demo/演示视频.mp4`（5 段，约 1 分 33 秒，1920×1132，真实终端录屏）
+- 演示视频：`demo/演示视频.mp4`（5 段，约 2 分 03 秒，1920×1132，真实终端录屏，含中文旁白；第 4 段展示真实 Function Calling 过程，第 5 段展示 119 项测试与覆盖率总结）
 - 旁白脚本：`demo/演示脚本.md`
 - 截图与报告：`docs/screenshots/`、`docs/`
 
